@@ -68,7 +68,7 @@ The examples below illustrate how the metric behaves under different types of fo
     </td>
     <td valign="top">
       <strong>Mass and in-time error.</strong><br>
-      Mass error measures whether the total demand over the horizon is correct. In-time error measures whether enough demand has been forecasted before actual demand occurs.
+      Mass error measures how accurately the total demand over the horizon is forecasted. In-time error measures whether enough demand has been forecasted before actual demand occurs.
     </td>
   </tr>
 </table>
@@ -126,12 +126,26 @@ This configuration is appropriate when the forecast is intended to represent a r
 The version of the metric used in the licentiate thesis <a href="https://urn.kb.se/resolve?urn=urn:nbn:se:bth-28531"><code>Decision Support through Global Demand Forecasting</code></a> is preserved in the licentiate_thesis branch. The <code>main</code> branch contains the current version of the implementation.
 </p>
 
+<hr>
+
 <h2>License</h2>
 
 <p>
 This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
 </p>
 
+<h2>Citation</h2>
+
 <p>
-Please cite the corresponding paper when using this metric in academic work.
+If you use Intermittent Alignment Error in academic work, please cite:
 </p>
+
+<pre><code>@article{flyckt2026evaluating,
+    title = {Evaluating timing-aware intermittent demand forecasts},
+    journal = {Intelligent Systems with Applications},
+    volume = {32},
+    pages = {200755},
+    year = {2026},
+    doi = {10.1016/j.iswa.2026.200755},
+    author = {Flyckt, Jonatan and Westphal, Florian and Lavesson, Niklas}
+}</code></pre>
